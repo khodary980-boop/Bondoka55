@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اجمل بندقه 🎀👑</title>
+<style>
+  body{margin:0;font-family:tahoma,sans-serif;background:linear-gradient(135deg,#ffd6e0,#ff9ebb);min-height:100vh;color:#4a1525;text-align:center}
+  #boxScreen{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+  .env{background:#fff;border:3px solid #d4af37;border-radius:18px;padding:30px 20px;width:100%;max-width:340px;box-shadow:0 12px 30px rgba(0,0,0,.15);cursor:pointer}
+  .envTitle{background:#d81b60;color:#fff;padding:14px 18px;border-radius:30px;font-size:18px;font-weight:bold}
+  #passArea{display:none;margin-top:20px;cursor:default}
+  input{width:88%;padding:11px;border:2px solid #f48fb1;border-radius:20px;text-align:center;font-size:15px;outline:none;margin-bottom:12px}
+  .btn{background:#d81b60;color:#fff;border:none;padding:11px 24px;border-radius:22px;font-size:15px;font-weight:bold;cursor:pointer;width:92%}
+  #err{color:red;font-size:13px;margin-top:8px;display:none}
+  #mainPage{display:none;max-width:480px;margin:auto;padding:20px 14px 45px}
+  h1{color:#ad1457;font-size:24px;margin-bottom:15px}
+  .card{background:rgba(255,255,255,.92);border-radius:18px;padding:15px;margin-bottom:18px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+  .cell{background:#fff0f5;border:1px solid #f8bbd0;border-radius:12px;padding:8px 4px}
+  .cell b{display:block;font-size:18px;color:#c2185b}
+  .quranBox{display:flex;align-items:center;justify-content:space-between;gap:10px;border:2px solid #d4af37;background:#fffdf7}
+  .disc{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #d4af37;animation:spin 8s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .playBtn{background:#d81b60;color:#fff;border:none;border-radius:50%;width:42px;height:42px;font-size:16px;cursor:pointer}
+  .card img.photo{width:100%;border-radius:14px;display:block;margin-bottom:10px}
+  .txt{font-size:15px;line-height:1.8;font-weight:bold}
+  .wa{display:inline-block;margin-top:10px;background:#25d366;color:#fff;text-decoration:none;padding:12px 24px;border-radius:25px;font-weight:bold;font-size:16px}
+  .sign{margin-top:18px;font-weight:bold;color:#6a1b4d}
+</style>
+</head>
+<body>
+
+<div id="boxScreen">
+  <div class="env" onclick="openBox()">
+    <div class="envTitle" id="sealText">دوسي هنا يا بندقةة 🎀👑</div>
+    <div id="passArea" onclick="event.stopPropagation()">
+      <input type="text" id="pw" placeholder="اكتبي الباسورد يا Bondoka">
+      <button class="btn" onclick="checkPw()">دوسي هنا يا بندقه</button>
+      <div id="err">الباسورد غلط يا بندقة</div>
+    </div>
+  </div>
+</div>
+
+<div id="mainPage">
+  <h1>اجــمــل بــنــدقــه ڪدة ڪدة</h1>
+
+  <div class="card">
+    <div style="font-weight:bold;color:#ad1457;font-size:17px">بدايه كلامنا</div>
+    <div class="grid">
+      <div class="cell"><b id="s">00</b><span>ثانية</span></div>
+      <div class="cell"><b id="m">00</b><span>دقيقة</span></div>
+      <div class="cell"><b id="h">00</b><span>ساعة</span></div>
+      <div class="cell"><b id="d">00</b><span>يوم</span></div>
+    </div>
+  </div>
+
+  <div class="card quranBox">
+    <img src="IMG-20261130-WA0029.jpg" class="disc" id="disc" alt="">
+    <div style="flex:1;text-align:right;font-weight:bold;color:#5d1049">
+      <div>آية قرآنية</div>
+      <div style="font-size:13px;color:#8d6e00">لعل الله يُحدث بعد ذلك أمراً</div>
+    </div>
+    <button class="playBtn" id="pBtn" onclick="togglePlay()">❚❚</button>
+    <audio id="aud" src="ssstik.io_1793728679105.mp3" loop></audio>
+  </div>
+
+  <div class="card">
+    <img src="IMG-20261130-WA0029.jpg" class="photo" alt="">
+    <div class="txt">لعل الله يُحدث بعد ذلك أمراً: تذكير بأن ما يبدو مغلقاً أو صعباً اليوم قد يتبدل فجأة إلى خير وفرح.</div>
+  </div>
+
+  <div class="card">
+    <img src="IMG-20261130-WA0027.jpg" class="photo" alt="">
+    <div class="txt">إذا بكت عيناك حزناً، فثق بأن الله يخبئ لتلك العينين شيئاً يجعلها تبكي فرحاً.</div>
+  </div>
+
+  <div class="card">
+    <img src="IMG-20261130-WA0026.jpg" class="photo" alt="">
+    <div class="txt">ربما يكون في الأمر خيرة: قد يُصرف عنك ما تحب أو يطول انتظارك لحكمة لا تدركها إلا لاحقاً، فيُعوّضك الله بما هو أجمل.</div>
+  </div>
+
+  <div class="card">
+    <img src="IMG-20261130-WA0025.jpg" class="photo" alt="">
+    <div class="txt">لا تحزن إن أُغلق باب تريده: فقد يفتح الله لك أبواباً أوسع وأكثر رحمة لم تكن في حسبانك.</div>
+  </div>
+
+  <div class="card">
+    <img src="IMG-20261130-WA0028.jpg" class="photo" alt="">
+    <div class="txt">ما ذبلت عين إلا وفوقها رب يخبئ لها الفرح: طمأنينة بأن الدموع لا تذهب سدى، وأن العوض قادم من عند الله.</div>
+  </div>
+
+  <div class="card">
+    <a class="wa" href="https://api.whatsapp.com/send?phone=+201155852870&text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%B2%D9%8A%20%D8%A8%D9%86%D8%AF%D9%82%D9%87" target="_blank">💬 تواصل واتساب</a>
+    <div class="sign">تصميم 𝑯𝒐𝒔𝒔𝒂𝒎 لــ بــنـدقــة</div>
+  </div>
+</div>
+
+<script>
+function openBox(){
+  document.getElementById("sealText").style.display="none";
+  document.getElementById("passArea").style.display="block";
+}
+function checkPw(){
+  var val=document.getElementById("pw").value.trim();
+  if(val==="Bondoka"){
+    document.getElementById("boxScreen").style.display="none";
+    document.getElementById("mainPage").style.display="block";
+    var a=document.getElementById("aud");
+    a.play().catch(function(){ document.getElementById("pBtn").textContent="▶"; });
+  }else{
+    document.getElementById("err").style.display="block";
+  }
+}
+function togglePlay(){
+  var a=document.getElementById("aud"), b=document.getElementById("pBtn"), d=document.getElementById("disc");
+  if(a.paused){ a.play(); b.textContent="❚❚"; d.style.animationPlayState="running"; }
+  else{ a.pause(); b.textContent="▶"; d.style.animationPlayState="paused"; }
+}
+var start=new Date("2026-11-26T00:00:00").getTime();
+setInterval(function(){
+  var diff=Math.max(0,Date.now()-start);
+  document.getElementById("d").textContent=String(Math.floor(diff/864e5)).padStart(2,"0");
+  document.getElementById("h").textContent=String(Math.floor(diff%864e5/36e5)).padStart(2,"0");
+  document.getElementById("m").textContent=String(Math.floor(diff%36e5/6e4)).padStart(2,"0");
+  document.getElementById("s").textContent=String(Math.floor(diff%6e4/1e3)).padStart(2,"0");
+},1000);
+</script>
+</body>
+</html>
