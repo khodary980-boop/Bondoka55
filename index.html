@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>اجمل بندقه 🎀👑</title>
 <style>
-  *{box-sizing:border-box;margin:0;padding:0;font-family:tahoma,arial,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0;font-family:tahoma,arial,sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+  input{-webkit-user-select:text;user-select:text}
   body{background:radial-gradient(circle at top,#ffe5ec 0%,#ffb3c6 55%,#ff8fab 100%);min-height:100vh;color:#4a1525;text-align:center}
 
   /* شاشة الظرف الرومانسي الفخم */
@@ -23,7 +24,6 @@
     overflow:hidden;
   }
 
-  /* زخرفة خفيفة للظرف من الداخل والجانبين */
   .env-body::before{
     content:"";
     position:absolute;
@@ -44,19 +44,19 @@
     clip-path:polygon(0 0,50% 100%,100% 0);
     transform-origin:top center;
     transition:transform .65s cubic-bezier(.34,1.3,.64,1);
-    z-index:3;
+    z-index:2;
+    pointer-events:none;
     filter:drop-shadow(0 5px 8px rgba(136,14,79,.25));
   }
 
   .env-wrap.open .env-flap{
     transform:rotateX(180deg);
-    z-index:1;
   }
 
   /* ختم الظرف الرومانسي */
   .env-seal{
     position:relative;
-    z-index:4;
+    z-index:10;
     margin-top:26px;
     display:inline-block;
     background:linear-gradient(135deg,#c2185b 0%,#880e4f 100%);
@@ -79,8 +79,8 @@
   #passBox{
     display:none;
     position:relative;
-    z-index:5;
-    background:rgba(255,255,255,.96);
+    z-index:12;
+    background:rgba(255,255,255,.97);
     border:1.5px solid #f48fb1;
     border-radius:16px;
     padding:18px 15px;
@@ -154,13 +154,13 @@
 <body>
 
 <div id="envScreen">
-  <div class="env-wrap" id="envWrap" onclick="openEnv()">
+  <div class="env-wrap" id="envWrap" onclick="openEnv(event)">
     <div class="env-body">
       <div class="env-flap"></div>
-      <div class="env-seal" id="seal">دوسي هنا يا بندقةة 🎀👑</div>
+      <button type="button" class="env-seal" id="seal" onclick="openEnv(event)">دوسي هنا يا بندقةة 🎀👑</button>
       <div id="passBox" onclick="event.stopPropagation()">
         <input type="text" id="pw" placeholder="اكتبي الباسورد يا Bondoka">
-        <button onclick="enterSite()">دوسي هنا يا بندقه</button>
+        <button type="button" onclick="enterSite()">دوسي هنا يا بندقه</button>
         <div id="err">الباسورد غلط يا بندقة.. جربي تاني 🎀</div>
       </div>
     </div>
@@ -186,9 +186,72 @@
       <div style="font-size:12px;color:#9c7808;font-weight:bold">✨ آية قرآنية</div>
       <div style="font-size:16px;color:#5c1a33;font-weight:bold;margin-top:3px">لَعَلَّ اللَّهَ يُحْدِثُ بَعْدَ ذَٰلِكَ أَمْرًا</div>
     </div>
-    <button class="pBtn" id="pBtn" onclick="toggleAudio()">❚❚</button>
+    <button type="button" class="pBtn" id="pBtn" onclick="toggleAudio()">❚❚</button>
     <audio id="aud" src="ssstik.io_1793728679105.mp3" loop></audio>
   </div>
 
   <div class="box">
-    <img src="IMG-20261130-WA0029.jpg" class="photo
+    <img src="IMG-20261130-WA0029.jpg" class="photo" alt="">
+    <div class="caption">لعل الله يُحدث بعد ذلك أمراً: تذكير بأن ما يبدو مغلقاً أو صعباً اليوم قد يتبدل فجأة إلى خير وفرح.</div>
+  </div>
+
+  <div class="box">
+    <img src="IMG-20261130-WA0027.jpg" class="photo" alt="">
+    <div class="caption">إذا بكت عيناك حزناً، فثق بأن الله يخبئ لتلك العينين شيئاً يجعلها تبكي فرحاً.</div>
+  </div>
+
+  <div class="box">
+    <img src="IMG-20261130-WA0026.jpg" class="photo" alt="">
+    <div class="caption">ربما يكون في الأمر خيرة: قد يُصرف عنك ما تحب أو يطول انتظارك لحكمة لا تدركها إلا لاحقاً، فيُعوّضك الله بما هو أجمل.</div>
+  </div>
+
+  <div class="box">
+    <img src="IMG-20261130-WA0025.jpg" class="photo" alt="">
+    <div class="caption">لا تحزن إن أُغلق باب تريده: فقد يفتح الله لك أبواباً أوسع وأكثر رحمة لم تكن في حسبانك.</div>
+  </div>
+
+  <div class="box">
+    <img src="IMG-20261130-WA0028.jpg" class="photo" alt="">
+    <div class="caption">ما ذبلت عين إلا وفوقها رب يخبئ لها الفرح: طمأنينة بأن الدموع لا تذهب سدى، وأن العوض قادم من عند الله.</div>
+  </div>
+
+  <div class="box">
+    <a class="wa" href="https://api.whatsapp.com/send?phone=+201155852870&text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%B2%D9%8A%20%D8%A8%D9%86%D8%AF%D9%82%D9%87" target="_blank">💬 تواصل واتساب</a>
+    <div class="sign">تصميم 𝑯𝒐𝒔𝒔𝒂𝒎 لــ بــنـدقــة</div>
+  </div>
+</div>
+
+<script>
+function openEnv(e){
+  if(e) e.stopPropagation();
+  document.getElementById("envWrap").classList.add("open");
+  document.getElementById("seal").style.display="none";
+  document.getElementById("passBox").style.display="block";
+}
+function enterSite(){
+  var p=document.getElementById("pw").value.trim();
+  if(p==="Bondoka"){
+    document.getElementById("envScreen").style.display="none";
+    document.getElementById("mainPage").style.display="block";
+    var a=document.getElementById("aud");
+    a.play().catch(function(){document.getElementById("pBtn").textContent="▶";});
+  }else{
+    document.getElementById("err").style.display="block";
+  }
+}
+function toggleAudio(){
+  var a=document.getElementById("aud"),b=document.getElementById("pBtn"),d=document.getElementById("disc");
+  if(a.paused){a.play();b.textContent="❚❚";d.style.animationPlayState="running";}
+  else{a.pause();b.textContent="▶";d.style.animationPlayState="paused";}
+}
+var start=new Date("2026-11-26T00:00:00").getTime();
+setInterval(function(){
+  var diff=Math.max(0,Date.now()-start);
+  document.getElementById("d").textContent=String(Math.floor(diff/864e5)).padStart(2,"0");
+  document.getElementById("h").textContent=String(Math.floor(diff%864e5/36e5)).padStart(2,"0");
+  document.getElementById("m").textContent=String(Math.floor(diff%36e5/6e4)).padStart(2,"0");
+  document.getElementById("s").textContent=String(Math.floor(diff%6e4/1e3)).padStart(2,"0");
+},1000);
+</script>
+</body>
+</html>
